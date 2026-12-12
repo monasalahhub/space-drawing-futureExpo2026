@@ -10,4 +10,4 @@ the app scans it with the camera, removes the paper background and turns it into
 
 ## Publish
 Settings > Pages > Deploy from a branch > main > / (root) > Save.
-Open [(https://monasalahhub.github.io/space-drawing-futureExpo2026/)]in Safari and allow the camera.
+Open [(https://monasalahhub.github.io/space-drawing-futureExpo2026/)] in Safari and allow the camera.
